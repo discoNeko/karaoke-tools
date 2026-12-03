@@ -7538,5 +7538,35 @@
     "registeredAt": "2026-11-12T22:56:54+09:00",
     "status": "prepared",
     "memo": ""
+  },
+  {
+    "id": "yt_wW1UjAtAZ1A",
+    "title": "痛いの痛いの飛んでいけっ",
+    "artists": ["MIMI", "saewool"],
+    "tieUp": "",
+    "youtubeUrl": "https://www.youtube.com/watch?v=wW1UjAtAZ1A",
+    "registeredAt": "2026-11-25T00:40:10+09:00",
+    "status": "prepared",
+    "memo": ""
+  },
+  {
+    "id": "yt_GBGSbH14BlE",
+    "title": "縛",
+    "artists": ["でんの子P", "可不"],
+    "tieUp": "",
+    "youtubeUrl": "https://www.youtube.com/watch?v=GBGSbH14BlE",
+    "registeredAt": "2026-12-03T23:34:21+09:00",
+    "status": "interested",
+    "memo": ""
+  },
+  {
+    "id": "yt_zQqIm-EVlkQ",
+    "title": "コウフク貯金",
+    "artists": ["MIMI", "初音ミク"],
+    "tieUp": "",
+    "youtubeUrl": "https://www.youtube.com/watch?v=zQqIm-EVlkQ",
+    "registeredAt": "2026-12-03T23:34:21+09:00",
+    "status": "interested",
+    "memo": ""
   }
 ]
